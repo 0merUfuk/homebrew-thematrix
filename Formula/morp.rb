@@ -5,20 +5,20 @@
 class Morp < Formula
   desc "Autonomous development infrastructure generator"
   homepage "https://github.com/0merUfuk/the-matrix"
-  version "1.9.0"
+  version "1.10.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/morp_1.9.0_darwin_amd64.tar.gz"
-      sha256 "1b6b15247a38ade04c0a1725ac10c4c819f2bdead9722579db29b1e906b084db"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/morp_1.10.0_darwin_amd64.tar.gz"
+      sha256 "1040d492ad11dbe6242644644bf2f3e920ff01565a04208221b18e4e31ef46a1"
 
       define_method(:install) do
         bin.install "morp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/morp_1.9.0_darwin_arm64.tar.gz"
-      sha256 "09122821990dd45f35d90fd84da1bde51e4b1f641686f209afe12861fc4b6d77"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/morp_1.10.0_darwin_arm64.tar.gz"
+      sha256 "5f034efff105950143fb5a16a651eaf5b72dbd182ca9c45fa8a314ecec7b7d5e"
 
       define_method(:install) do
         bin.install "morp"
@@ -28,15 +28,15 @@ class Morp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/morp_1.9.0_linux_amd64.tar.gz"
-      sha256 "19069ed8f0fef0ef8b9d25e3799f19a00299a36d91ef357bc76520f3f7ef4c9e"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/morp_1.10.0_linux_amd64.tar.gz"
+      sha256 "fef4089bf5d9938ab3668145df4f36946ddc5bed470b82c653e7b8c08a593731"
       define_method(:install) do
         bin.install "morp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/morp_1.9.0_linux_arm64.tar.gz"
-      sha256 "b101b39ca8398fca52eb10daf1916b03a10b334f8a7960eef43e1a9dc99b6d59"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/morp_1.10.0_linux_arm64.tar.gz"
+      sha256 "670afd22b69afb695dabb6993fe0e1d284b23f7cb4ab638aeb4725c0351af88b"
       define_method(:install) do
         bin.install "morp"
       end
