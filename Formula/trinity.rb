@@ -5,20 +5,20 @@
 class Trinity < Formula
   desc "Maintenance runtime for Claude Code agent ecosystems"
   homepage "https://github.com/0merUfuk/the-matrix"
-  version "1.9.0"
+  version "1.10.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/trinity_1.9.0_darwin_amd64.tar.gz"
-      sha256 "06e203e99c9f15a49084b99242db21d0a0af2f85c86411378ef823abd818d532"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/trinity_1.10.0_darwin_amd64.tar.gz"
+      sha256 "6c07b01ba5027f52ec57d1d269307f504121fe73e9b5e69006cd9ab876702923"
 
       define_method(:install) do
         bin.install "trinity"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/trinity_1.9.0_darwin_arm64.tar.gz"
-      sha256 "e43f36941cbc9de1dfcc0200d03b2f44ae0288391ac37090001b004bb5ed6d65"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/trinity_1.10.0_darwin_arm64.tar.gz"
+      sha256 "07f566a701c2239f0dfe08f789901f03a22f6e92e43e914445e5841bf87915db"
 
       define_method(:install) do
         bin.install "trinity"
@@ -28,15 +28,15 @@ class Trinity < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/trinity_1.9.0_linux_amd64.tar.gz"
-      sha256 "b7be2f63787d7bcf0498c2e43230b28bdb760839f200991774c6653bad0a8477"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/trinity_1.10.0_linux_amd64.tar.gz"
+      sha256 "4e9ca43265a2f129616f6ff3d7efd0590448c5e98aa7ab735292a1a7f5f534c5"
       define_method(:install) do
         bin.install "trinity"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/trinity_1.9.0_linux_arm64.tar.gz"
-      sha256 "19b114b86559bc3e1e1f40ade3b1673d6074e28f075a4119263b461ccaf15b84"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/trinity_1.10.0_linux_arm64.tar.gz"
+      sha256 "c3620318d3f7fdcc59e4e47a00f5cbc3f1553d51c7265de844a8126d774cb69d"
       define_method(:install) do
         bin.install "trinity"
       end
