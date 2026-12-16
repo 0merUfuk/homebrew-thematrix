@@ -5,20 +5,20 @@
 class Oracle < Formula
   desc "Knowledge synthesis engine for any tech stack"
   homepage "https://github.com/0merUfuk/the-matrix"
-  version "1.9.0"
+  version "1.10.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/oracle_1.9.0_darwin_amd64.tar.gz"
-      sha256 "2c822465f35c6b03018066846f009cab933bdefe0de434b97cf01719ec45a2a6"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/oracle_1.10.0_darwin_amd64.tar.gz"
+      sha256 "36586b5e39f4512031e5b6ab98bf3e5f7a080184e86c6e791f5faf2708faba77"
 
       define_method(:install) do
         bin.install "oracle"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/oracle_1.9.0_darwin_arm64.tar.gz"
-      sha256 "c453b66c6728d1cfd76260e9c185837cf00f737e0787e88133cf617c1d148e42"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/oracle_1.10.0_darwin_arm64.tar.gz"
+      sha256 "d8d1819e0af5ecf8329fb405e5ff49d735dedbb33913f26f961410b5e3f72107"
 
       define_method(:install) do
         bin.install "oracle"
@@ -28,15 +28,15 @@ class Oracle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/oracle_1.9.0_linux_amd64.tar.gz"
-      sha256 "993c5bc6c50f5edda4d2216d66a5e6e62877c37395c6d4a639a0770377b50fc5"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/oracle_1.10.0_linux_amd64.tar.gz"
+      sha256 "a0ba9fa9cbb91a77ad3f757fcfea1f9f24d216e3d29d366962ca5d5d824c3ee1"
       define_method(:install) do
         bin.install "oracle"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/oracle_1.9.0_linux_arm64.tar.gz"
-      sha256 "dbf63cb79cb5c233e3f18c80718a4f1ab770fc5911d7a53cbaf53b5dc3afbf26"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/oracle_1.10.0_linux_arm64.tar.gz"
+      sha256 "450234156e5732768cdf39ee91e517907c4b785104cbc8314c077926de029484"
       define_method(:install) do
         bin.install "oracle"
       end
