@@ -5,20 +5,20 @@
 class Neo < Formula
   desc "Meta-CLI orchestrator for the-matrix agent ecosystem"
   homepage "https://github.com/0merUfuk/the-matrix"
-  version "1.9.0"
+  version "1.10.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/neo_1.9.0_darwin_amd64.tar.gz"
-      sha256 "8466bec440d661e8337722b093d00201058ce719290ac00089a2eb8401fa82a0"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/neo_1.10.0_darwin_amd64.tar.gz"
+      sha256 "6f6ec4273ae5707938ea45278390f9d71907d678fd55816a42d9f99b25b5088e"
 
       define_method(:install) do
         bin.install "neo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/neo_1.9.0_darwin_arm64.tar.gz"
-      sha256 "5bcedc161b389e04377fa2a36a3f95b917e17a49415edeb43e8525f4446deaf2"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/neo_1.10.0_darwin_arm64.tar.gz"
+      sha256 "a2ee86f506da799d1dc73eeb35f2377ed89ceeb0fb0a904bb5f4d2cd9d745547"
 
       define_method(:install) do
         bin.install "neo"
@@ -28,15 +28,15 @@ class Neo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/neo_1.9.0_linux_amd64.tar.gz"
-      sha256 "e0411a5c3a20e77745a48319b61f07c316dc4781d516ad32caf3bd8880da0a11"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/neo_1.10.0_linux_amd64.tar.gz"
+      sha256 "f3a6d8a0f7372329ca6a91af65362304e1a1a3a2928d60863121bd4de86fcb28"
       define_method(:install) do
         bin.install "neo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.9.0/neo_1.9.0_linux_arm64.tar.gz"
-      sha256 "de8c64998ad72133b3285116331a69c6a71991f62aefcb378ee62e7391bd7ba5"
+      url "https://github.com/0merUfuk/the-matrix/releases/download/v1.10.0/neo_1.10.0_linux_arm64.tar.gz"
+      sha256 "8877ac13d7b899217a69fe493b1f0f495d2a7bec866d34b021760bd92fe0dce2"
       define_method(:install) do
         bin.install "neo"
       end
